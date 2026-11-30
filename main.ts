@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const EXCUSE =
-  "Sorry - my dog locked me out of the house, then sat on the porch judging me while I missed the deadline.";
+  "My printer jammed, ate the report, then flashed 'PC LOAD LETTER' at me like that was my problem.";
 
 const chars = [...EXCUSE].length;
 if (chars < 1 || chars > 120) {
